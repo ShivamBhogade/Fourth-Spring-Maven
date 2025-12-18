@@ -12,6 +12,7 @@ public class FourthSpringApplication {
 		ApplicationContext ac = SpringApplication.run(FourthSpringApplication.class, args);
 		Employee emp = ac.getBean(Employee.class);
 		System.out.println(emp);
+		System.out.println("Hello World!");
 	}
 
 }
